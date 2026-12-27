@@ -1,47 +1,19 @@
 {
   "username": "devgugga",
-  "generated_at": "2026-12-26T21:46:42Z",
+  "generated_at": "2026-12-27T05:40:39Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 8983,
-  "active_days": 224,
-  "current_streak": 102,
-  "longest_streak": 102,
+  "total_contributions": 9006,
+  "active_days": 225,
+  "current_streak": 103,
+  "longest_streak": 103,
   "best_day": {
     "date": "2026-11-14",
     "count": 266
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1488,7 +1460,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 99
+      "count": 100
     },
     {
       "date": "2026-12-25",
@@ -1496,7 +1468,11 @@
     },
     {
       "date": "2026-12-26",
-      "count": 85
+      "count": 98
+    },
+    {
+      "date": "2026-12-27",
+      "count": 9
     }
   ]
 }
